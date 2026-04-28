@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travell Go | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="topnav">
+    <a class="brand" href="home.html">Travell <span>Go</span></a>
+    <a class="active" href="home.html">Home</a>
+    <a href="About.html">About Us</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <header id="travelCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Red Fort"></button>
+      <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1" aria-label="Golden Temple"></button>
+      <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2" aria-label="Taj Mahal"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="red fort.webp" class="d-block w-100 hero-slide" alt="Red Fort in Delhi">
+        <div class="carousel-caption">
+          <h1>Travell Go</h1>
+          <p>Simple travel ideas for Delhi, Amritsar, and Agra.</p>
+          <a class="btn btn-warning" href="Gallery.html">See Places</a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="golden temple.png" class="d-block w-100 hero-slide" alt="Golden Temple in Amritsar">
+        <div class="carousel-caption">
+          <h2>Visit Amritsar</h2>
+          <p>See the Golden Temple and enjoy a peaceful trip.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="taj mahal.png" class="d-block w-100 hero-slide" alt="Taj Mahal in Agra">
+        <div class="carousel-caption">
+          <h2>Explore Agra</h2>
+          <p>Visit the Taj Mahal and discover Mughal history.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#travelCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#travelCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="section">
+      <p class="eyebrow">Popular Places</p>
+      <h2 class="section-title">Start With These Trips</h2>
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <article class="card destination-card">
+            <img src="red fort.webp" class="card-img-top" alt="Red Fort">
+            <div class="card-body">
+              <h5 class="card-title">Delhi</h5>
+              <p class="card-text">Visit the Red Fort, markets, and historic streets.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card destination-card">
+            <img src="golden temple.png" class="card-img-top" alt="Golden Temple">
+            <div class="card-body">
+              <h5 class="card-title">Amritsar</h5>
+              <p class="card-text">See the Golden Temple and enjoy a peaceful trip.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card destination-card">
+            <img src="taj mahal.png" class="card-img-top" alt="Taj Mahal">
+            <div class="card-body">
+              <h5 class="card-title">Agra</h5>
+              <p class="card-text">Explore the Taj Mahal and Mughal history.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Travell Go | Simple travel plans</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

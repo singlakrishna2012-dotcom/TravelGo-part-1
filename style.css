@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #173f3a;
+  --gold: #f3b633;
+  --paper: #fbfaf7;
+  --soft: #e8f3ee;
+  --ink: #24312f;
+  --muted: #5f6f6c;
+  --shadow: 0 12px 30px rgba(23, 63, 58, 0.13);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.topnav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 6%;
+  background: var(--green);
+  flex-wrap: wrap;
+}
+
+.brand {
+  margin-right: auto;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand span,
+.eyebrow {
+  color: var(--gold);
+}
+
+.topnav a:not(.brand) {
+  color: #e8fff7;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.topnav a:hover,
+.topnav a.active {
+  background: var(--gold);
+  color: var(--green);
+}
+
+.hero-slide {
+  height: 500px;
+  object-fit: cover;
+  filter: brightness(0.62);
+}
+
+.carousel-caption {
+  bottom: 18%;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.carousel-caption h1,
+.carousel-caption h2 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.carousel-caption p,
+.lead-text {
+  max-width: 720px;
+  line-height: 1.7;
+}
+
+.lead-text {
+  color: var(--muted);
+}
+
+.section {
+  padding: 56px 6%;
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  color: var(--green);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.destination-card,
+.info-box {
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.destination-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-body,
+.info-box {
+  padding: 22px;
+}
+
+.info-box {
+  background: #fff;
+}
+
+.info-box h4,
+.card-title {
+  color: var(--green);
+  font-weight: 800;
+}
+
+.contact-list {
+  box-shadow: var(--shadow);
+}
+
+.list-group-item.active {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+footer {
+  padding: 22px 6%;
+  background: var(--green);
+  color: #e8fff7;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .brand {
+    width: 100%;
+  }
+
+  .topnav a:not(.brand) {
+    flex: 1 1 auto;
+    text-align: center;
+    font-size: 14px;
+    padding: 9px 10px;
+  }
+
+  .hero-slide {
+    height: 380px;
+  }
+
+  .carousel-caption h1,
+  .carousel-caption h2 {
+    font-size: 32px;
+  }
+
+  .section {
+    padding: 40px 5%;
+  }
+}
